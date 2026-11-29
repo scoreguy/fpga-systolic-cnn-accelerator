@@ -1,0 +1,16 @@
+.Xil/
+project/
+xsim.dir/
+__pycache__/
+*.wdb
+*.jou
+*.log
+*.pb
+*.vvp
+*.dcp
+*.str
+models/
+live/*.hex
+live/*.csv
+live/verified.txt
+sim/actual.hex

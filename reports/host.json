@@ -1,0 +1,14 @@
+{
+  "model.tflite": {
+    "model_bytes": 333288,
+    "sha256": "597a384c8c2c8a1276f04702f25013b7838f2f814f1ca7c174d295b73e3d6b7b",
+    "median_ms": 13.701949967071414,
+    "p95_ms": 16.576085053384308
+  },
+  "palm_detection_lite.tflite": {
+    "model_bytes": 1985440,
+    "sha256": "e9a4aaddf90dda56a87235303cf00e4c2d3fb28725f68fd88772997dac905c18",
+    "median_ms": 411.99674998642877,
+    "p95_ms": 443.551060045138
+  }
+}
